@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Frontend Assessment Navigation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      media="all"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      crossorigin="anonymous"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      referrerpolicy="no-referrer"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <!-- LOGO -->
+          <a class="navbar-brand" href="#">
+            <img src="img/logo.svg" alt="Brand Logo" />
+          </a>
+
+          <!-- Mobile Toggle -->
+          <div class="mobilemenu">
+            <a
+              href="#"
+              class="search-btn mt-1 d-flex d-lg-none"
+              aria-label="Search"
+              data-bs-toggle="modal"
+              data-bs-target="#megaSearch"
+            >
+              <img src="img/header_search.svg" />
+            </a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="fas fa-bars toggler-open"></i>
+              <i class="fas fa-times toggler-close"></i>
+            </button>
+          </div>
+
+          <!-- MENU -->
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav">
+              <!-- PRODUCTS (MEGA MENU) -->
+              <li class="nav-item dropdown position-static">
+                <a
+                  class="nav-link dropdown-toggle menu-link"
+                  href="#"
+                  data-bs-toggle="dropdown"
+                >
+                  <span class="menu-icon">
+                    <img src="img/products.svg" />
+                  </span>
+                  <span>Products</span>
+                </a>
+
+                <div class="dropdown-menu">
+                  <div class="container">
+                    <div class="mega-grid">
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/aluminum-foil.png" alt="" />
+                          <h5>Aluminum Foil</h5>
+                          <p>Perfect for grilling, baking, and more.</p>
+                        </a>
+                      </div>
+
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/parchment-paper.png" alt="" />
+                          <h5>Parchment Paper</h5>
+                          <p>Oven-safe, non-stick performance.</p>
+                        </a>
+                      </div>
+
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/disposable-bakeware.png" alt="" />
+                          <h5>Disposable Bakeware</h5>
+                          <p>Great for any meal, with no cleanup.</p>
+                        </a>
+                      </div>
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/cooking-bags-liners.png" alt="" />
+                          <h5>Cooking Bags & Liners</h5>
+                          <p>
+                            Fast & easy cleanup, with no soaking or scrubbing.
+                          </p>
+                        </a>
+                      </div>
+
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/CutriteWaxPaper.png" alt="" />
+                          <h5>Wax & Freezer Paper</h5>
+                          <p>Protect surfaces & keeps food fresh longer.</p>
+                        </a>
+                      </div>
+
+                      <div class="mega-item">
+                        <a href="#">
+                          <img src="img/otherproducts.png" alt="" />
+                          <h5>Other Products</h5>
+                          <p>Butcher Paper, Plastic Wrap, and Baking Cups.</p>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- RECIPES -->
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#">
+                  <span class="menu-icon">
+                    <img src="img/recipes.svg" />
+                  </span>
+                  <span>Recipes</span>
+                </a>
+              </li>
+
+              <!-- TIPS -->
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#">
+                  <span class="menu-icon">
+                    <img src="img/tips.svg" />
+                  </span>
+                  <span>Tips & <br />How-Tos</span>
+                </a>
+              </li>
+
+              <!-- HOLIDAYS -->
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#">
+                  <span class="menu-icon">
+                    <img src="img/holidays.svg" />
+                  </span>
+                  <span>Holidays & <br />Entertaining</span>
+                </a>
+              </li>
+
+              <!-- OUR STORY -->
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#">
+                  <span class="menu-icon">
+                    <img src="img/story.svg" />
+                  </span>
+                  <span>Our<br />Story</span>
+                </a>
+              </li>
+            </ul>
+
+            <!-- SEARCH -->
+            <div class="nav-right ms-lg-3">
+              <!-- SOCIAL ICONS WRAPPER -->
+              <div class="social-wrapper">
+                <a href="#" role="button">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#" role="button">
+                  <i class="fab fa-twitter"></i>
+                </a>
+
+                <a href="#" role="button">
+                  <span class="sr-only">Instagram</span>
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" role="button">
+                  <span class="sr-only">Youtube</span>
+                  <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" role="button">
+                  <span class="sr-only">Pinterest</span>
+                  <i class="fab fa-pinterest"></i>
+                </a>
+              </div>
+
+              <!-- SEARCH -->
+              <a
+                href="#"
+                class="search-btn mt-2 d-none d-lg-block"
+                aria-label="Search"
+                data-bs-toggle="modal"
+                data-bs-target="#megaSearch"
+              >
+                <img src="img/header_search.svg" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MEGA SEARCH MODAL -->
+    <div
+      class="modal fade mega-search"
+      id="megaSearch"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <!-- HEADER -->
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close btn-close-white ms-auto"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <!-- BODY -->
+          <div
+            class="modal-body d-flex align-items-center justify-content-center"
+          >
+            <div class="search-box text-center">
+              <input
+                type="search"
+                class="form-control mega-search-input"
+                placeholder="What are you looking for?"
+                autofocus
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
